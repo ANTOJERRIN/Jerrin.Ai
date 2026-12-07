@@ -2493,3 +2493,36 @@ a {
   .has-portfolio-deck .work-filters .btn { min-height: 44px; padding-inline: 0.65rem; }
   .showreel-list .btn { min-height: 44px; }
 }
+
+
+/* Readable content surfaces above the existing video backdrop. */
+.has-portfolio-deck .portfolio-deck > .section:not(.hero) > .container {
+  padding: clamp(1.2rem, 3vw, 2.5rem);
+  border: 1px solid var(--glass-border);
+  border-radius: 1.25rem;
+  background: rgba(11, 8, 22, 0.94);
+  box-shadow: 0 12px 28px rgba(6, 4, 13, 0.28);
+}
+.has-portfolio-deck .portfolio-deck :is(.container, .about-grid, .timeline-card, .project-card, .glass-card) {
+  min-width: 0;
+}
+.has-portfolio-deck .portfolio-deck :is(p, h1, h2, h3, h4, li, a) {
+  overflow-wrap: break-word;
+}
+.aws-leadership-image {
+  display: block;
+  width: min(100%, 280px);
+  height: auto;
+  margin-top: 1rem;
+  border-radius: 0.75rem;
+}
+@media (max-width: 600px) {
+  .has-portfolio-deck .portfolio-deck > .section:not(.hero) > .container {
+    padding: 1rem;
+  }
+  .has-portfolio-deck .timeline-item { padding-left: 38px; padding-right: 0; }
+  .has-portfolio-deck .timeline::after { left: 12px; }
+  .has-portfolio-deck .timeline-item::after { left: 6px; }
+  .has-portfolio-deck .timeline-card { padding: 1rem; }
+  .has-portfolio-deck .hero-actions .btn { min-width: 0; }
+}
