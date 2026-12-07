@@ -2564,7 +2564,6 @@ a {
   min-width: 0;
 }
 @media (max-width: 600px) {
-  .has-portfolio-deck:has(#home:not([hidden])) .header:not(.menu-open) + .sidebar-pointer { display: none; }
   .has-portfolio-deck .hero .hero-wrapper,
   .has-portfolio-deck .hero-content,
   .has-portfolio-deck .hero-copy { min-width: 0; }
