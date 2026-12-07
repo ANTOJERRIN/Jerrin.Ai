@@ -2526,3 +2526,23 @@ a {
   .has-portfolio-deck .timeline-card { padding: 1rem; }
   .has-portfolio-deck .hero-actions .btn { min-width: 0; }
 }
+
+
+/* Public LeetCode profile statistics */
+.about-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.leetcode-progress { margin-top: 1.25rem; padding: 1.2rem; }
+.leetcode-progress-header { display: flex; justify-content: space-between; align-items: start; flex-wrap: wrap; gap: 0.75rem; }
+.leetcode-progress-header h3 { margin: 0.25rem 0 0; font-size: 1.15rem; }
+.leetcode-progress-header a { color: var(--color-cyan); font-size: 0.85rem; font-weight: 700; }
+.leetcode-eyebrow { color: #ffbd62; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.09em; }
+.about-info .leetcode-status { margin: 0.75rem 0 0; font-size: 0.8rem; }
+.leetcode-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.5rem; margin-top: 1rem; }
+.leetcode-metrics[hidden] { display: none; }
+.leetcode-metrics div { min-width: 0; padding: 0.65rem 0.4rem; border-radius: 0.65rem; background: rgba(255,255,255,0.05); text-align: center; }
+.leetcode-metrics strong, .leetcode-metrics span { display: block; }
+.leetcode-metrics strong { font-size: 1.25rem; color: #fff; }
+.leetcode-metrics span { font-size: 0.7rem; color: var(--text-secondary); }
+@media (max-width: 480px) {
+  .leetcode-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .about-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
