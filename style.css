@@ -2546,3 +2546,31 @@ a {
   .leetcode-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .about-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+/* Keep home content readable as the background videos change. */
+.has-portfolio-deck .hero-copy {
+  background: rgba(11, 8, 22, 0.94);
+}
+.has-portfolio-deck .hero-actions .btn-secondary {
+  background: rgba(18, 13, 32, 0.96);
+  border-color: rgba(188, 163, 255, 0.52);
+  color: #fff;
+}
+.has-portfolio-deck .hero-actions .btn-secondary:hover {
+  background: #2d2146;
+}
+.has-portfolio-deck .home-card {
+  background: rgba(18, 13, 32, 0.94);
+  min-width: 0;
+}
+@media (max-width: 600px) {
+  .has-portfolio-deck:has(#home:not([hidden])) .header:not(.menu-open) + .sidebar-pointer { display: none; }
+  .has-portfolio-deck .hero .hero-wrapper,
+  .has-portfolio-deck .hero-content,
+  .has-portfolio-deck .hero-copy { min-width: 0; }
+  .has-portfolio-deck .hero-copy { text-align: left; }
+  .has-portfolio-deck .hero-subtitle { justify-content: flex-start; }
+  .has-portfolio-deck .hero-desc { margin-inline: 0; }
+  .has-portfolio-deck .home-card { gap: 0.4rem; }
+  .has-portfolio-deck .home-card strong { text-align: right; overflow-wrap: anywhere; }
+}
