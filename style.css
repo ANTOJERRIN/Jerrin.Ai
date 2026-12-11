@@ -2101,12 +2101,20 @@ a {
 /* ForMa branding and repository actions */
 .forma-company { display: flex; align-items: center; gap: 10px; }
 .forma-timeline-logo { object-fit: contain; border-radius: 8px; }
-.projects .project-card { min-width: 0; }
-.projects .project-header { gap: 12px; }
+/* Compact project cards with natural height and fully visible content. */
+.projects .projects-grid { gap: 14px; align-items: start; }
+.projects .project-card { min-width: 0; padding: 14px; justify-content: flex-start; }
+.projects .project-header { gap: 8px; margin-bottom: 8px; }
+.projects .project-icon-box { width: 30px; height: 30px; flex-shrink: 0; }
 .projects .project-tag { text-align: right; }
-.projects .project-card-text { flex-grow: 1; }
-.projects .project-meta { justify-content: flex-end; }
-.projects .project-link { display: inline-flex; align-items: center; gap: 8px; padding: 8px 2px; }
+.projects .project-subtitle { margin-bottom: 6px; }
+.projects .project-card-text { flex-grow: 0; margin-bottom: 8px; }
+.projects .project-tech-tags { margin-bottom: 8px; }
+.projects .project-meta { justify-content: flex-end; flex-wrap: wrap; gap: 4px 14px; padding-top: 6px; }
+.projects .project-link { display: inline-flex; align-items: center; gap: 6px; padding: 6px 2px; }
+@media (max-width: 768px) {
+  .projects .project-link { min-height: 44px; }
+}
 .projects .project-link:focus-visible { outline: 2px solid var(--color-cyan); outline-offset: 4px; border-radius: 4px; }
 
 :focus-visible {
