@@ -83,21 +83,23 @@ document.addEventListener('DOMContentLoaded', () => {
   const toast = document.getElementById('toast');
   const toastText = document.getElementById('toast-text');
 
+  let toastTimer;
   copyElements.forEach(element => {
-    element.addEventListener('click', () => {
-      const textToCopy = element.getAttribute('data-copy');
-      const label = element.getAttribute('data-label') || "Information";
-      
-      navigator.clipboard.writeText(textToCopy).then(() => {
-        toastText.textContent = `${label} copied to clipboard!`;
-        toast.classList.add('show');
-        
-        setTimeout(() => {
-          toast.classList.remove('show');
-        }, 3000);
-      }).catch(err => {
-        console.error('Failed to copy: ', err);
-      });
+    element.addEventListener('click', async () => {
+      const textToCopy = element.dataset.copy;
+      const label = element.dataset.label || 'Contact detail';
+      try {
+        await navigator.clipboard.writeText(textToCopy);
+        toastText.textContent = `${label} copied to clipboard.`;
+      } catch {
+        toastText.textContent = `Copy unavailable. ${label}: ${textToCopy}`;
+      }
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove('show');
+        toastText.textContent = '';
+      }, 5000);
     });
   });
 
