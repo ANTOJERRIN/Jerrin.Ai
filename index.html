@@ -1069,12 +1069,12 @@
         </p>
         
         <div class="contact-methods">
-          <div class="copy-badge" data-copy="ajant2007@gmail.com" data-label="Email">
+          <button type="button" class="copy-badge" data-copy="ajant2007@gmail.com" data-label="Email" aria-label="Copy email">
             <i class="fa-regular fa-envelope"></i> ajant2007@gmail.com <i class="fa-regular fa-copy"></i>
-          </div>
-          <div class="copy-badge" data-copy="+919566298639" data-label="Phone Number">
+          </button>
+          <button type="button" class="copy-badge" data-copy="+919566298639" data-label="Phone Number" aria-label="Copy phone number">
             <i class="fa-solid fa-phone"></i> +91 95662 98639 <i class="fa-regular fa-copy"></i>
-          </div>
+          </button>
         </div>
         
         <div class="social-links">
@@ -1142,8 +1142,8 @@
   </div>
 
   <!-- Toast Copy Notification -->
-  <div class="toast" id="toast">
-    <i class="fa-solid fa-circle-check"></i> <span id="toast-text">Copied to clipboard!</span>
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span id="toast-text"></span>
   </div>
 
   <!-- Scripts -->
